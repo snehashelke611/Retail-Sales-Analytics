@@ -1,0 +1,101 @@
+Row ID,Order ID,Order Date,Category,Product Name,Region,Sales,Profit
+1,DM0001,27-01-2026,Groceries,Aashirvaad Atta,East,2453,268
+2,DM0002,25-02-2026,Household,Surf Excel,West,3656,306
+3,DM0003,26-02-2026,Beverages,Coca Cola,South,4797,498
+4,DM0004,19-04-2026,Snacks,Kurkure,East,253,43
+5,DM0005,27-01-2026,Personal Care,Lux,Central,1473,155
+6,DM0006,09-03-2026,Groceries,Sugar,Central,992,122
+7,DM0007,21-01-2026,Groceries,Sugar,South,4592,436
+8,DM0008,12-01-2026,Household,Lizol,West,3162,472
+9,DM0009,08-04-2026,Beverages,Sprite,West,853,155
+10,DM0010,23-02-2026,Personal Care,Patanjali Shampoo,Central,3188,317
+11,DM0011,11-02-2026,Personal Care,Dove Soap,East,1601,230
+12,DM0012,25-03-2026,Snacks,Haldiram Bhujia,East,2411,479
+13,DM0013,10-03-2026,Groceries,Tata Salt,South,462,81
+14,DM0014,24-02-2026,Groceries,Tata Salt,Central,4846,897
+15,DM0015,05-03-2026,Snacks,Haldiram Bhujia,East,3958,384
+16,DM0016,03-04-2026,Household,Lizol,South,4988,655
+17,DM0017,29-01-2026,Beverages,Pepsi,West,4374,608
+18,DM0018,08-04-2026,Beverages,Pepsi,South,3658,554
+19,DM0019,30-01-2026,Household,Vim Bar,West,4534,499
+20,DM0020,10-02-2026,Household,Lizol,South,2986,278
+21,DM0021,10-05-2026,Snacks,Lays Chips,East,2357,463
+22,DM0022,06-04-2026,Groceries,Fortune Oil,East,4358,667
+23,DM0023,03-04-2026,Beverages,Coca Cola,West,2855,395
+24,DM0024,22-01-2026,Personal Care,Clinic Plus,West,674,73
+25,DM0025,02-05-2026,Snacks,Lays Chips,East,4563,784
+26,DM0026,24-02-2026,Household,Harpic,South,2371,339
+27,DM0027,23-04-2026,Household,Harpic,Central,2753,352
+28,DM0028,28-03-2026,Household,Vim Bar,West,1191,130
+29,DM0029,28-02-2026,Groceries,Tata Salt,West,2004,162
+30,DM0030,13-03-2026,Groceries,Aashirvaad Atta,East,2906,257
+31,DM0031,04-03-2026,Snacks,Bingo,South,4617,442
+32,DM0032,01-04-2026,Snacks,Haldiram Bhujia,South,1759,160
+33,DM0033,26-01-2026,Snacks,Haldiram Bhujia,West,4025,739
+34,DM0034,05-03-2026,Groceries,Sugar,West,2979,524
+35,DM0035,16-02-2026,Beverages,Pepsi,South,4593,614
+36,DM0036,24-04-2026,Personal Care,Patanjali Shampoo,West,2246,415
+37,DM0037,24-01-2026,Household,Surf Excel,West,614,97
+38,DM0038,13-04-2026,Beverages,Pepsi,East,3529,487
+39,DM0039,09-03-2026,Groceries,Tata Salt,South,3304,265
+40,DM0040,09-02-2026,Snacks,Kurkure,South,3665,599
+41,DM0041,22-03-2026,Beverages,Sprite,West,1983,389
+42,DM0042,15-01-2026,Groceries,Aashirvaad Atta,East,4985,684
+43,DM0043,02-03-2026,Household,Surf Excel,West,1722,151
+44,DM0044,21-01-2026,Snacks,Lays Chips,West,4866,533
+45,DM0045,03-03-2026,Snacks,Kurkure,Central,2336,244
+46,DM0046,28-04-2026,Personal Care,Patanjali Shampoo,Central,1272,204
+47,DM0047,19-01-2026,Personal Care,Dove Soap,West,276,37
+48,DM0048,18-01-2026,Household,Harpic,Central,4344,485
+49,DM0049,16-05-2026,Beverages,Sprite,Central,2534,250
+50,DM0050,09-03-2026,Groceries,Fortune Oil,East,1048,201
+51,DM0051,23-02-2026,Groceries,Aashirvaad Atta,Central,4732,466
+52,DM0052,14-01-2026,Personal Care,Clinic Plus,Central,2362,332
+53,DM0053,03-02-2026,Groceries,Sugar,Central,2466,210
+54,DM0054,24-05-2026,Personal Care,Clinic Plus,South,3819,558
+55,DM0055,20-05-2026,Groceries,Aashirvaad Atta,East,816,157
+56,DM0056,02-02-2026,Groceries,Fortune Oil,South,4971,727
+57,DM0057,02-04-2026,Groceries,Fortune Oil,West,3187,598
+58,DM0058,09-02-2026,Beverages,Pepsi,South,1042,127
+59,DM0059,15-02-2026,Beverages,Pepsi,West,1650,306
+60,DM0060,08-04-2026,Personal Care,Patanjali Shampoo,West,2232,250
+61,DM0061,31-03-2026,Groceries,Sugar,South,2022,210
+62,DM0062,13-04-2026,Personal Care,Clinic Plus,East,2026,167
+63,DM0063,31-03-2026,Personal Care,Lux,Central,768,150
+64,DM0064,30-01-2026,Household,Vim Bar,West,4592,549
+65,DM0065,10-01-2026,Personal Care,Clinic Plus,Central,4956,968
+66,DM0066,22-04-2026,Groceries,Sugar,Central,3031,507
+67,DM0067,07-03-2026,Household,Surf Excel,East,3355,630
+68,DM0068,04-04-2026,Groceries,Sugar,East,213,30
+69,DM0069,18-03-2026,Snacks,Lays Chips,West,2904,449
+70,DM0070,22-05-2026,Household,Lizol,Central,3545,422
+71,DM0071,14-02-2026,Beverages,Pepsi,South,3644,582
+72,DM0072,19-03-2026,Household,Lizol,West,3526,513
+73,DM0073,30-04-2026,Personal Care,Clinic Plus,Central,3721,648
+74,DM0074,22-01-2026,Snacks,Haldiram Bhujia,East,1950,275
+75,DM0075,21-03-2026,Personal Care,Lux,East,965,171
+76,DM0076,02-05-2026,Beverages,Pepsi,East,1407,116
+77,DM0077,09-04-2026,Household,Surf Excel,East,3930,509
+78,DM0078,28-01-2026,Snacks,Haldiram Bhujia,West,2198,214
+79,DM0079,13-01-2026,Snacks,Bingo,South,1640,289
+80,DM0080,16-05-2026,Household,Harpic,South,1194,160
+81,DM0081,21-05-2026,Household,Lizol,South,3825,587
+82,DM0082,12-03-2026,Snacks,Bingo,East,4088,547
+83,DM0083,15-03-2026,Household,Vim Bar,West,2159,243
+84,DM0084,05-02-2026,Beverages,Sprite,West,2951,349
+85,DM0085,17-01-2026,Beverages,Pepsi,East,3337,544
+86,DM0086,16-01-2026,Snacks,Haldiram Bhujia,South,2910,422
+87,DM0087,28-05-2026,Beverages,Frooti,West,3390,639
+88,DM0088,10-04-2026,Snacks,Haldiram Bhujia,Central,248,47
+89,DM0089,05-05-2026,Snacks,Bingo,South,4199,446
+90,DM0090,12-02-2026,Groceries,Sugar,South,2953,473
+91,DM0091,25-05-2026,Snacks,Bingo,South,4575,380
+92,DM0092,16-02-2026,Groceries,Aashirvaad Atta,South,3711,357
+93,DM0093,25-03-2026,Groceries,Fortune Oil,South,3305,394
+94,DM0094,06-03-2026,Personal Care,Patanjali Shampoo,South,2479,422
+95,DM0095,31-03-2026,Groceries,Sugar,West,358,60
+96,DM0096,21-02-2026,Beverages,Coca Cola,East,529,90
+97,DM0097,25-05-2026,Groceries,Tata Salt,West,2154,204
+98,DM0098,30-01-2026,Beverages,Frooti,East,2299,395
+99,DM0099,28-05-2026,Beverages,Sprite,Central,1085,162
+100,DM0100,27-01-2026,Snacks,Haldiram Bhujia,East,1824,162
